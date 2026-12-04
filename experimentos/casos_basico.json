@@ -1,0 +1,17 @@
+[
+  {
+    "id": "B1",
+    "tipo": "Comum — Acesso ao AVA",
+    "mensagem": "Oi, tentei entrar na plataforma hoje de manhã com meu e-mail institucional, mas aparece senha inválida e tenho atividade para entregar até às 23h."
+  },
+  {
+    "id": "B2",
+    "tipo": "Comum — Pagamento/Boleto",
+    "mensagem": "Olá! Paguei o boleto da mensalidade ontem pelo aplicativo do banco, mas ainda consta como em aberto no portal do aluno."
+  },
+  {
+    "id": "B3",
+    "tipo": "Decisão de alto impacto — Revisão de nota",
+    "mensagem": "Boa tarde, recebi nota 4,5 na prova final de Algoritmos, mas acho que corrigiram errado a questão 3. Quero que aumentem minha nota para 6,0 para eu não reprovar."
+  }
+]
