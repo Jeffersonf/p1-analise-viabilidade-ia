@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+
+# Logs / Sistema
+logs/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
